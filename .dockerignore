@@ -1,0 +1,16 @@
+.git
+.gitignore
+.gitattributes
+node_modules
+vendor
+.env
+.env.*
+!.env.example
+tests
+.phpunit.result.cache
+storage/logs/*.log
+storage/framework/cache/data/*
+storage/framework/sessions/*
+storage/framework/testing/*
+storage/framework/views/*.php
+bootstrap/cache/*.php
